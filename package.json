@@ -1,0 +1,19 @@
+{
+  "name": "trello-clone",
+  "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:migrate": "pnpm --filter @trello/api db:migrate",
+    "db:studio": "pnpm --filter @trello/api db:studio",
+    "db:generate": "pnpm --filter @trello/api db:generate"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.17",
+    "typescript": "^5.9.3"
+  }
+}

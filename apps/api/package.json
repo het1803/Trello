@@ -1,0 +1,33 @@
+{
+  "name": "@trello/api",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "dotenv -e ../../.env -e .env -- prisma generate",
+    "db:migrate": "dotenv -e ../../.env -e .env -- prisma migrate dev",
+    "db:studio": "dotenv -e ../../.env -e .env -- prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "@trello/shared": "workspace:*",
+    "cors": "^2.8.6",
+    "dotenv": "^17.0.0",
+    "express": "^5.3.0",
+    "ioredis": "^5.6.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.15.0",
+    "dotenv-cli": "^8.0.0",
+    "prisma": "^6.19.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
